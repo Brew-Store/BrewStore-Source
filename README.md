@@ -24,7 +24,7 @@ Or tap to add it to BrewStore directly:
 
 | Entry | Version | Notes |
 |---|---|---|
-| BrewStore | 1.3.1 | The latest release. Free — button says **Get**. |
+| BrewStore | 1.3.2 | The latest release. Free — button says **Get**. Older version (1.3.1) is in the entry's `versions` array. |
 | TapRoom | 1.0.6 | Build, preview, validate, and publish a BrewStore source from your phone. Free — button says **Get**. Older versions (1.0.0–1.0.5) are in the entry's `versions` array. |
 
 ## Files
