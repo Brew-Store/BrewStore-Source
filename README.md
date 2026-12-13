@@ -1,6 +1,7 @@
 # BrewStore
 
-The official BrewStore source. One app: the latest BrewStore.
+The official BrewStore source. Two apps: the latest BrewStore
+and TapRoom, its creator-side companion.
 
 It parses as a **BrewStore native** source (`bruStoreVersion`), an
 **AltStore** source, and an **ESign** source — the app entry carries
@@ -23,7 +24,8 @@ Or tap to add it to BrewStore directly:
 
 | Entry | Version | Notes |
 |---|---|---|
-| BrewStore | 1.3.0 | The latest release. Free — button says **Get**. |
+| BrewStore | 1.3.1 | The latest release. Free — button says **Get**. |
+| TapRoom | 1.0.6 | Build, preview, validate, and publish a BrewStore source from your phone. Free — button says **Get**. Older versions (1.0.0–1.0.5) are in the entry's `versions` array. |
 
 ## Files
 
